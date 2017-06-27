@@ -2,7 +2,7 @@
 
 Click the links for more information.
 
-1. [MintPup porteus-boot](https://github.com/DebianDog/MintPup-Trusty/wiki/Porteus-boot) – porteus initrd1.xz made for Ubuntu kernel (thanks to Fred and sfs).
+1. [MintPup porteus-boot](https://github.com/DebianDog/MintPup-Trusty/wiki/Porteus-boot) – porteus initrd1.xz made for Ubuntu kernel (by Fred and sfs).
 
 Chose this one if you are familiar with Porteus or Puppy linux.
 
